@@ -1,0 +1,9 @@
+export { Dashboard } from './Dashboard';
+export { ClientesPage } from './ClientesPage';
+export { BalanzasPage } from './BalanzasPage';
+export { CertificadosPage } from './CertificadosPage';
+export { CotizacionesPage } from './CotizacionesPage';
+export { OrdenesPage } from './OrdenesPage';
+export { TecnicosPage } from './TecnicosPage';
+export { TicketsPage } from './TicketsPage';
+export { CronogramaPage } from './CronogramaPage';
